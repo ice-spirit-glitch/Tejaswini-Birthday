@@ -1,0 +1,73 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Playfair Display", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-hand: "Caveat", cursive;
+  --shadow-scrapbook: 0 14px 35px -10px rgba(24, 40, 62, 0.24);
+  --shadow-glow: 0 0 32px rgba(233, 173, 72, 0.25);
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    overflow-x: hidden;
+  }
+
+  body {
+    overflow-x: hidden;
+    font-family: "Plus Jakarta Sans", system-ui, sans-serif;
+  }
+}
+
+/* 3D Flip Card Utilities */
+.perspective-1200 {
+  perspective: 1200px;
+}
+
+.transform-style-3d {
+  transform-style: preserve-3d;
+}
+
+.backface-hidden {
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+}
+
+.rotate-y-180 {
+  transform: rotateY(180deg);
+}
+
+/* Subtle Scrapbook Paper Texture */
+.scrapbook-paper {
+  background-color: #f8f4e9;
+  background-image: radial-gradient(rgba(36, 60, 89, 0.05) 1px, transparent 1px);
+  background-size: 20px 20px;
+}
+
+.beige-paper {
+  background-color: #f3e4ca;
+  background-image: radial-gradient(rgba(169, 71, 39, 0.06) 1px, transparent 1px);
+  background-size: 22px 22px;
+}
+
+/* Desktop custom cursor support */
+@media (pointer: fine) {
+  .custom-carrot-active * {
+    cursor: none !important;
+  }
+}
+
+/* Accessibility: respect reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

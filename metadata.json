@@ -1,0 +1,6 @@
+{
+  "name": "A Little World Called Us",
+  "description": "An interactive Zootopia-inspired birthday storybook and memory scrapbook for Tejaswini (My Judy), from her Nick.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
