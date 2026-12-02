@@ -67,7 +67,7 @@ export const BIRTHDAY_CONFIG = {
    * and set `musicFileUrl: '/audio/theme.mp3'`.
    * If the file is missing or null, the music toggle plays a gentle built-in Web Audio music-box lullaby.
    */
-  musicFileUrl: '/audio/theme.mp3',
+  musicFileUrl: './audio/theme.mp3',
 
   /**
    * Optional: If you supply your own licensed Judy & Nick artwork files in `public/art/`,
