@@ -205,7 +205,7 @@ export const BIRTHDAY_CONFIG = {
     },
     {
       id: 'mem-12',
-      imageUrl: 'public/photos/photo-14.jpeg',
+      imageUrl: 'public/photos/photo-12.jpg',
       title: 'Had never thought a photo can sing as well',
       caption: 'Naina tere kajrare hai, naino pe hum dil haare hai... anjaane hi tere naino ne, waade kiye kai sare hai...',
       category: 'Nick and Judy moments',
