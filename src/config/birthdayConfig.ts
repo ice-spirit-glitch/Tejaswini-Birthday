@@ -115,7 +115,7 @@ export const BIRTHDAY_CONFIG = {
   galleryPhotos: [
     {
       id: 'mem-1',
-      imageUrl: 'public/photos/photo-01.jpeg',
+      imageUrl: '/photos/photo-01.jpeg',
       title: 'Favourite Moment #1',
       caption: 'Just me and my Gajreliii <3',
       category: 'Our favourite moments',
